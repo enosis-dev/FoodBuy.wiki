@@ -23,3 +23,4 @@ Have a look at this document: http://spark.apache.org/docs/latest/programming-gu
   - Any kind of set operations such as "except".  
   - Avoid calling Actions(Collect, Count, Reduce etc.) on dataframe early in the computation as it will perform all the computational logic. Call actions at the very end, that way spark can optimize the query as necessary. More on actions: http://spark.apache.org/docs/latest/programming-guide.html#actions.   
   - But please remember, never sacrifice code correctness for sake of performance. Because an optimized code which produces incorrect result in some edge cases is still a wrong code. So only avoid the above points if you think that does not hurt code correctness.  
+6. When to use joins and when not to: ## http://www.simonouellette.com/blog/spark-join-when-not-to-use-it  
